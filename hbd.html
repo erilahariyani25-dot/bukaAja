@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Selamat Ulang Tahun</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3, #fad0c4);
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      color: #fff;
+      font-size: 55px;
+      text-shadow: 0 0 15px rgba(255,255,255,0.7);
+      opacity: 0;
+      animation: fadeIn 3s ease forwards, glow 2s infinite alternate;
+    }
+
+    h3 {
+      margin-top: 20px;
+      max-width: 700px;
+      font-size: 20px;
+      color: #fff;
+      font-weight: 400;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+      opacity: 0;
+      animation: fadeIn 3s ease 2s forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #ff7eb3; }
+      to { text-shadow: 0 0 20px #fff, 0 0 40px #ff758c; }
+    }
+
+    /* Balon animasi */
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 70px;
+      height: 90px;
+      border-radius: 50%;
+      animation: floatUp 10s linear infinite;
+    }
+
+    .balloon:before {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      left: 50%;
+      width: 2px;
+      height: 50px;
+      background: #333;
+      transform: translateX(-50%);
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) rotate(0); opacity: 1; }
+      100% { transform: translateY(-120vh) rotate(20deg); opacity: 0; }
+    }
+
+    .b1 { left: 10%; background: #ff6b6b; animation-delay: 0s; }
+    .b2 { left: 25%; background: #6bc5ff; animation-delay: 2s; }
+    .b3 { left: 45%; background: #ffd93d; animation-delay: 4s; }
+    .b4 { left: 65%; background: #9b5de5; animation-delay: 6s; }
+    .b5 { left: 85%; background: #06d6a0; animation-delay: 8s; }
+
+    /* Confetti */
+    .confetti {
+      position: absolute;
+      top: -10px;
+      width: 10px;
+      height: 20px;
+      background: red;
+      opacity: 0.8;
+      animation: fall 5s linear infinite;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(110vh) rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday Putri Rahma Anggraeni 🎂</h1>
+  
+  <h3>Sorry telat ngucapin bro, gua cuma mau ngucapin aja kok 🙏<br>
+  Sehat selalu buat lu dan keluarga <br>
+  And I want to say sorry for all.</h3>
+
+  <!-- Balon -->
+  <div class="balloon b1"></div>
+  <div class="balloon b2"></div>
+  <div class="balloon b3"></div>
+  <div class="balloon b4"></div>
+  <div class="balloon b5"></div>
+
+  <!-- Confetti (JS buat random warna & posisi) -->
+  <script>
+    function createConfetti() {
+      const confetti = document.createElement("div");
+      confetti.classList.add("confetti");
+      confetti.style.left = Math.random() * window.innerWidth + "px";
+      confetti.style.background = `hsl(${Math.random()*360}, 100%, 50%)`;
+      confetti.style.animationDuration = (Math.random() * 3 + 3) + "s";
+      document.body.appendChild(confetti);
+      
+      setTimeout(() => confetti.remove(), 5000);
+    }
+    setInterval(createConfetti, 200);
+  </script>
+</body>
+</html>

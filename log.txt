@@ -1,0 +1,37 @@
+Username:  | Password: 
+Username:  | Password: 
+Username: ucok | Password: ucok123
+Username: ucok | Password: ucok1234
+Username: dadang | Password: dadang123
+Username: kiki12@gmail.com | Password: 1234567
+Username: kiki12@gmail.com | Password: 1234567
+Username: 38252twe | Password: afnalfw
+Username: kiki12@gmail.com | Password: 1234567
+Username: 23523 | Password: 2352352
+Username: yyaya | Password: 2rahfkajrh3i32
+Username: dc mvmxvzxxzv,z | Password: mnfasfka | Waktu: 2025-08-26 05:51:31
+Username: aFA | Password: KUYY | Waktu: 2025-08-26 06:37:13
+Username: FHIWHF | Password: WFQWF | Waktu: 2025-08-26 06:41:32
+Username: kiki12@gmail.com | Password: 1234567 | Waktu: 2025-08-26 06:45:40
+[2025-08-27 03:25:22] USER: kik | PASS: 1234567 | STATUS: FAILED
+[2025-08-27 03:28:08] USER: k | PASS: 1234567 | STATUS: FAILED
+[2025-08-27 03:33:47] USER: kVSH | PASS: 1234567 | STATUS: FAILED
+[2025-08-27 03:39:13] Login Instagram | Username: gasga | Password: 1234567 | Note: Login menggunakan akun sosial media
+[2025-08-27 03:49:09] Login Instagram | Username: aduhh | Password: 1234567 | Note: Login menggunakan akun Instagram
+[2025-08-27 03:50:41] Login Instagram | Username: ou | Password: 1234567 | Note: Login menggunakan akun Instagram
+[2025-08-27 03:55:19] Login Instagram | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Instagram
+[Unknown] Username: fbaksa | Password: 1234567 | Time: 2025-08-27 04:01:24
+[2025-08-27 04:03:28] Platform: Unknown | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:03:49] Platform: Unknown | Username: fw | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:05:44] Platform: Unknown | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:07:09] Platform: Unknown | Username: yayat | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:08:35] Platform: Unknown | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:10:27] Platform: Unknown | Username: vn,sm | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:15:59] Platform: Unknown | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:21:10] Platform: Unknown | Username: yyyy | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:22:51] Platform: Unknown | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:25:24] Platform: Unknown | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 04:27:21] Platform: Unknown | Username: om | Password: 1234567 | Note: Login menggunakan akun Unknown
+[2025-08-27 05:53:04] Platform: index | Username: uyaaa | Password: 1234567 | Note: Login dari halaman Index
+[2025-08-27 05:53:21] Platform: index | Username: admin | Password: 12345 | Note: Login dari halaman Index
+[2025-08-27 05:53:57] Platform: google | Username: kiki12@gmail.com | Password: 1234567 | Note: Login menggunakan akun Google
